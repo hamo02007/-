@@ -1,0 +1,6 @@
+<resources>
+    <string name="w_ayah_desc">آية من آياتي أو من القرآن كله، بتتغيّر كل ربع ساعة</string>
+    <string name="w_overall_desc">تقدّمك الكلي في الحفظ</string>
+    <string name="w_today_desc">تقدّم ورد النهاردة</string>
+    <string name="w_daily_desc">آية اليوم بالرسم العثماني</string>
+</resources>

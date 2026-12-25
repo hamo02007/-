@@ -1,0 +1,3 @@
+-keep class com.m7mdov.hifzi.widget.** { *; }
+-keep class com.m7mdov.hifzi.HifziApp { *; }
+-dontwarn org.jetbrains.annotations.**
